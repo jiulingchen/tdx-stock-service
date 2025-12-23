@@ -1,0 +1,12 @@
+# 基础依赖
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+websockets>=12.0  # WebSocket 支持库（uvicorn[standard] 应该包含，但显式声明确保安装）
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+orjson>=3.10.0
+
+# 引用共享基础设施模块（需要先安装）
+# 安装方式: pip install -e ../tdx-common-infra
+# 或者直接使用路径引用（开发环境）
+

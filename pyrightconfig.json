@@ -1,0 +1,10 @@
+{
+  "include": [
+    "."
+  ],
+  "extraPaths": [
+    "../tdx-common-infra"
+  ],
+  "reportMissingImports": "warning",
+  "reportMissingTypeStubs": false
+}
